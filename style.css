@@ -1,0 +1,67 @@
+/* First and last name */
+/* Current date */
+/* JS Image Swap Project */
+
+
+/* Reset rule */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Define CSS variables */
+:root {
+  --font-size: 16px;
+  --aquamarine: rgb(127, 255, 212);
+  --white: #fff;
+
+}
+
+body {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  grid-template-rows: 1fr 1fr 1fr;
+  grid-template-areas:
+  ". . ."
+ ". container ."
+  ". . .";
+  height: 100vh;
+  align-items: center;
+  background-color: rgb(192, 194, 197);
+  margin: 0;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+h2 {
+  margin: 0px;
+  color: rgb(0, 0, 0);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-size: 1.2rem;
+}
+
+#image-frame {
+  cursor: pointer;
+  width: 450px;
+  height: 350px;
+  object-fit: cover;
+  border-radius: 12px;
+  transition: transform 0.3s ease;
+}
+
+.image-container {
+  grid-area: container;
+  justify-items: center;
+  max-width: fit-content;
+  gap: 17px;
+  background-color: rgb(148,177,255);
+  padding: 30px;
+  border-radius: 18px;
+  box-shadow:5px 5px;
+}
+
+#image-frame {
+  transform: scale(1.02);
+}
